@@ -36,3 +36,8 @@ dist/
 # *.pt
 # *.safetensors
 # *.parquet
+
+# Downloaded GPT-2 weights, trained checkpoints, downloaded datasets
+gpt2/
+*.pth
+*.zip
