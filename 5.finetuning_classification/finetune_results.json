@@ -1,0 +1,9 @@
+{
+  "epochs": 5,
+  "minutes": 0.67,
+  "device": "cuda",
+  "train_accuracy": 0.9721153846153846,
+  "val_accuracy": 0.9731543624161074,
+  "test_accuracy": 0.9566666666666667,
+  "max_length": 120
+}
